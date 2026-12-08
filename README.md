@@ -1,7 +1,7 @@
 ## Seokjin Hong
 
 - Aspiring AI/Data Engineer
-- B.S. in Data Science, Myongji University (2026)
+- B.E. in Data Science, Myongji University (2026)
 - SSAFY 16th, Data Track (2026 ~)
 - Server Maintenance Intern (~ 2024.02)
 - ADsP, OPIc AL | [LinkedIn](https://www.linkedin.com/in/seokjin-hong-81884622a/)
