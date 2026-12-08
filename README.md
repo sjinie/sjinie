@@ -47,12 +47,13 @@
 
 ## Projects
 
-- **[Coffee Price Prediction](https://github.com/sjinie/Coffee_Price_Prediction)**: 아라비카 커피 선물 가격 범위를 매일 예측해 공개하는 1인 엔드투엔드 프로젝트 ([대시보드](https://coffee-price-sjinie.koreacentral.cloudapp.azure.com/))
-- **Dreaming LLM Wiki (가제, 비공개 진행 중)**: 필기와 관심 토픽 문서를 개념별 위키로 컴파일하고 밤마다 갱신하는 3인 팀 프로젝트
-- **[Weather RAG](https://github.com/sjinie/weather-rag)**: 관측 데이터와 기상청 문서를 근거로 오늘 날씨를 설명하는 RAG 서비스
-- **[MouseLock](https://github.com/sjinie/MouseLock)**: macOS 창 모드 게임용 커서 고정 메뉴바 앱
-- **[orca-dev](https://github.com/sjinie/orca-dev)**: 구현 모델과 검토 모델을 다른 프로바이더로 나누는 멀티 에이전트 개발 스킬
-- **[Algorithm](https://github.com/sjinie/Algorithm)**: 백준, SWEA 문제 풀이
+| 프로젝트 | 설명 | 구분 |
+|---|---|---|
+| [Coffee Price Prediction](https://github.com/sjinie/Coffee_Price_Prediction) | 아라비카 커피 선물 가격 범위를 매일 예측해 공개하는 엔드투엔드 프로젝트 ([대시보드](https://coffee-price-sjinie.koreacentral.cloudapp.azure.com/)) | 1인, 운영 중 |
+| Dreaming LLM Wiki (가제) | 필기와 관심 토픽 문서를 개념별 위키로 컴파일하고 밤마다 갱신하는 서비스 | 3인 팀, 비공개 진행 중 |
+| [Weather RAG](https://github.com/sjinie/weather-rag) | 관측 데이터와 기상청 문서를 근거로 오늘 날씨를 설명하는 RAG 서비스 | SSAFY 프로젝트 |
+| [MouseLock](https://github.com/sjinie/MouseLock) | macOS 창 모드 게임용 커서 고정 메뉴바 앱 | 개인 |
+| [orca-dev](https://github.com/sjinie/orca-dev) | 구현 모델과 검토 모델을 다른 프로바이더로 나누는 멀티 에이전트 개발 스킬 | 개인 |
 
 ## Activity
 

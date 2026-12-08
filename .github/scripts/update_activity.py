@@ -53,19 +53,26 @@ def default_branch(repo):
 
 def push_line(repo, pushes):
     """pushes: PushEvent payloads for one repo on one day, newest first."""
-    total, latest = 0, None
+    total, latest, fallback = 0, None, None
     for p in pushes:
         before, head = p.get("before", ""), p.get("head", "")
+        commits = []
         if before and set(before) != {"0"}:
             cmp_ = get(f"/repos/{repo}/compare/{before}...{head}")
             if cmp_:
                 total += cmp_.get("total_commits", 0)
-                latest = latest or (cmp_.get("commits") or [None])[-1]
-                continue
-        commit = get(f"/repos/{repo}/commits/{head}")
-        if commit:
-            total += 1
-            latest = latest or commit
+                commits = cmp_.get("commits") or []
+        if not commits:
+            commit = get(f"/repos/{repo}/commits/{head}")
+            if commit:
+                total += 1
+                commits = [commit]
+        fallback = fallback or (commits[-1] if commits else None)
+        # Merge commits only repeat a PR title, so show the newest real commit instead.
+        for c in reversed(commits):
+            if not latest and not c["commit"]["message"].startswith(("Merge pull request", "Merge branch")):
+                latest = c
+    latest = latest or fallback
     if not latest:
         return None
     msg = md_escape(latest["commit"]["message"])
@@ -73,17 +80,16 @@ def push_line(repo, pushes):
 
 
 def pr_line(repo, payload):
-    action = payload.get("action")
     number = payload.get("number") or payload.get("pull_request", {}).get("number")
     pr = get(f"/repos/{repo}/pulls/{number}")
     if not pr:
         return None
-    if action == "opened":
-        verb = "PR 생성"
-    elif action == "closed" and pr.get("merged_at"):
+    if pr.get("merged_at"):
         verb = "PR 병합"
+    elif pr.get("state") == "open":
+        verb = "PR 진행 중"
     else:
-        return None
+        return None  # closed without merge
     return f"{verb} #{number}: [{md_escape(pr['title'])}]({pr['html_url']})"
 
 
@@ -131,8 +137,8 @@ def build_lines():
             text = "새 저장소"
         if text:
             short = repo.split("/", 1)[1] if repo.startswith(f"{USER}/") else repo
-            lines.append(f"- `{when:%m.%d}` [{short}](https://github.com/{repo}) {text}")
-    return lines
+            lines.append((when, f"- `{when:%m.%d}` [{short}](https://github.com/{repo}) {text}"))
+    return [line for _, line in sorted(lines, key=lambda x: x[0], reverse=True)]
 
 
 def main():

@@ -31,7 +31,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USERNAME: ${{ github.repository_owner }}
           MAX_LINES: "8"
-          EXCLUDE_REPOS: sjinie/sjinie,sjinie/chzzk-anonymous-chat
+          EXCLUDE_REPOS: sjinie/sjinie,sjinie/chzzk-anonymous-chat,sjinie/Algorithm
 
       - name: Commit if changed
         run: |
