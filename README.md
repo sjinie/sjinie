@@ -66,12 +66,12 @@
 **최근 활동**
 
 <!--START_SECTION:activity-->
-- `12.08` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 생성 #26: [feat(model): PR #25 후속 보강·뉴스 피처 검증·2022–2026 평가 전환 및 자동 신호 복구](https://github.com/sjinie/Coffee_Price_Prediction/pull/26)
-- `12.07` [orca-dev](https://github.com/sjinie/orca-dev) 커밋 6건: [Merge pull request #5 from sjinie/refactor/run-task-loop](https://github.com/sjinie/orca-dev/commit/c3d07192c7aa6174ba37f7998ae9528fed38a6b0)
-- `12.07` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 36건: [Merge pull request #24 from sjinie/Run-5](https://github.com/sjinie/Coffee_Price_Prediction/commit/e4a5fe8ca7c3f6d174ec7ba77ecb1f9413fed672)
-- `12.07` [weather-rag](https://github.com/sjinie/weather-rag) 커밋 25건: [Merge pull request #2 from sjinie/docs/polish-prose](https://github.com/sjinie/weather-rag/commit/ee1bdc7cd3b6d69f98af2931f318d1f68f1b5f26)
-- `12.08` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 생성 #25: [feat(model): 20·60·120일 지평 재편 및 압축 서빙 모델(2026-12-08) 적용](https://github.com/sjinie/Coffee_Price_Prediction/pull/25)
-- `12.07` [weather-rag](https://github.com/sjinie/weather-rag) PR 생성 #2: [docs: README와 docs 문서의 문체를 다듬는다](https://github.com/sjinie/weather-rag/pull/2)
-- `12.07` [Algorithm](https://github.com/sjinie/Algorithm) 커밋 1건: [\[D2\] Title: 가랏! RC카!, Time: 63 ms, Memory: 54,112 KB -BaekjoonHub](https://github.com/sjinie/Algorithm/commit/c9ea34fe94347d2ef5a6b97d5ee6acc99c7dc16c)
-- `12.07` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 생성 #24: [feat: 여러 원자재를 묶은 방향 예측 (Run 5)](https://github.com/sjinie/Coffee_Price_Prediction/pull/24)
+- `12.08` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #26: [feat(model): PR #25 후속 보강·뉴스 피처 검증·2022–2026 평가 전환 및 자동 신호 복구](https://github.com/sjinie/Coffee_Price_Prediction/pull/26)
+- `12.08` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #19: [docs(readme): 비실무 면접관도 읽을 수 있게 쉬운 말과 핵심 문장 중심으로 다시 씀](https://github.com/sjinie/Coffee_Price_Prediction/pull/19)
+- `12.08` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #25: [feat(model): 20·60·120일 지평 재편 및 압축 서빙 모델(2026-12-08) 적용](https://github.com/sjinie/Coffee_Price_Prediction/pull/25)
+- `12.07` [weather-rag](https://github.com/sjinie/weather-rag) PR 병합 #2: [docs: README와 docs 문서의 문체를 다듬는다](https://github.com/sjinie/weather-rag/pull/2)
+- `12.07` [orca-dev](https://github.com/sjinie/orca-dev) 커밋 6건: [fix(review): 회귀·데이터 손실·보안은 명세 밖이어도 차단으로 명시](https://github.com/sjinie/orca-dev/commit/3e5901b13231afb5c0d69a3035084d6179953f98)
+- `12.07` [orca-dev](https://github.com/sjinie/orca-dev) PR 병합 #5: [refactor: Run을 Task로 나누고 Reviewer의 검증과 수정 요구를 줄임](https://github.com/sjinie/orca-dev/pull/5)
+- `12.07` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 36건: [docs(orca-dev): Run 5의 기록에 PR 링크를 적는다](https://github.com/sjinie/Coffee_Price_Prediction/commit/2e52ac60c44d42d681abb593bd4c0d3e055a5497)
+- `12.07` [weather-rag](https://github.com/sjinie/weather-rag) 커밋 25건: [docs: 문장부호와 번역투를 줄여 문서를 다시 다듬는다](https://github.com/sjinie/weather-rag/commit/442f600544628b8e733cd9668fccddc1778abf25)
 <!--END_SECTION:activity-->
