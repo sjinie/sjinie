@@ -63,7 +63,7 @@
   <img alt="GitHub 기여 그래프" src="https://raw.githubusercontent.com/sjinie/sjinie/output/github-snake.svg" />
 </picture>
 
-**최근 활동**
+**Recent Activity**
 
 <!--START_SECTION:activity-->
 - `12.08` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #26: [feat(model): PR #25 후속 보강·뉴스 피처 검증·2022–2026 평가 전환 및 자동 신호 복구](https://github.com/sjinie/Coffee_Price_Prediction/pull/26)
