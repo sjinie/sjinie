@@ -1,4 +1,4 @@
-## Seokjin Hong
+## Jinie
 
 - Aspiring AI/Data Engineer
 - B.E. in Data Science, Myongji University (2026)
