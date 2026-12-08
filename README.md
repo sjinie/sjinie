@@ -1,8 +1,10 @@
-## 홍석진 | 데이터 엔지니어링과 분석
+## Seokjin Hong
 
-**데이터 수집부터 검증, 서비스 운영까지 Python으로 직접 만드는 데이터 엔지니어 지망생입니다.**<br/>
-**학력** 명지대학교 데이터사이언스 전공 졸업 (2026.08) | SSAFY 16기 데이터 트랙 (2026.07 ~ 재학 중)<br/>
-**경력** IT 기업 서버 관리 인턴 (~ 2024.02) | **자격** ADsP, OPIc AL, 프로그래밍기능사 | [LinkedIn](https://www.linkedin.com/in/seokjin-hong-81884622a/)
+- Aspiring AI/Data Engineer
+- B.S. in Data Science, Myongji University (2026)
+- SSAFY 16th, Data Track (2026 ~)
+- Server Maintenance Intern (~ 2024.02)
+- ADsP, OPIc AL | [LinkedIn](https://www.linkedin.com/in/seokjin-hong-81884622a/)
 
 ## Tech Stack
 
