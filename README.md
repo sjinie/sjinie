@@ -18,10 +18,10 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-%23017CEE.svg?style=for-the-badge&logo=Apache%20Airflow&logoColor=white)
-![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-%2366CCFF.svg?style=for-the-badge&logo=apachehadoop&logoColor=black)
-![Apache Spark](https://img.shields.io/badge/apachespark-%23E25A1C.svg?style=for-the-badge&logo=apachespark&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/apachekafka-%23231F20.svg?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-%23017CEE.svg?style=for-the-badge&logo=Apache%20Airflow&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Hadoop-%2366CCFF.svg?style=for-the-badge&logo=apachehadoop&logoColor=black)
+![Spark](https://img.shields.io/badge/Spark-%23E25A1C.svg?style=for-the-badge&logo=apachespark&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-%23231F20.svg?style=for-the-badge&logo=apachekafka&logoColor=white)
 
 ![FastAPI](https://img.shields.io/badge/fastapi-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
@@ -43,7 +43,7 @@
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-%23D97757.svg?style=for-the-badge&logo=claudecode&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-%23000000.svg?style=for-the-badge)
 ![Antigravity](https://img.shields.io/badge/Antigravity-%234285F4.svg?style=for-the-badge&logo=google&logoColor=white)
-![Orca](https://img.shields.io/badge/Orca-%23334155.svg?style=for-the-badge)
+![Orca](https://img.shields.io/badge/Orca-%23334155.svg?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjYuNjcgNzAuNjcgMzE4LjYgMjAyLjY3Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJtIDE3Ny44MTMxMSwyNDguMzMzMzQgYyAyMy44MjMwNCwtNDEuMjk3OTMgNDAuNTQwNDUsLTY2Ljg0NjI2IDQ5LjUxMjA3LC03NS42NjY2NyA2LjgxNjg1LC02LjcwMTk2IDEwLjA3MzczLC04LjczNzQgMjAuMDcyNjUsLTEyLjU0NDc1IDM0LjU3ODIyLC0xMy4xNjY1NSA2MS4wNDY3NCwtMjYuNzg3MzMgNzIuMzcyMjIsLTM3LjI0Mjk1IDkuNjI5MjQsLTguODg5NjYgOS4zNDI4NiwtOS4wMTE0MiAtMjMuNDM2NzEsLTkuOTY0IC0zNS43MTc1NiwtMS4wMzc5NiAtNDMuNzI5ODksMC40MjExOSAtNjIuMTc1NDYsMTEuMzIzIC0xNi43MjExOCw5Ljg4MjY1IC0zNC4yMDEwMywzMC4xMTIyNSAtNDIuNzQ3MDQsNDkuNDcxNTcgLTIuNTczNTMsNS44Mjk4NSAtMTQuODEyOTQsNDQuMzA1NiAtMjcuOTYzOTksODcuOTA3NDcgLTIuODYwMzYsOS40ODM0MyAtMy4wMjQ2NiwxMS43MTYzMyAtMC44NjIxMywxMS43MTYzMyAwLjQ0MzgyLDAgNy4yOTY1OSwtMTEuMjUgMTUuMjI4MzksLTI1IHogbSAtNjUuMTQ2NDQsLTguMzIyNjcgQyAxMjAsMjM5LjMzMjYgMTMwLjUsMjM3LjUwOTc5IDEzNiwyMzUuOTU5OTggYyA1LjUsLTEuNTQ5OCAxMi4yNSwtMy4xMzc4MyAxNSwtMy41Mjg5NSAyLjc1LC0wLjM5MTExIDUsLTAuOTU0ODUgNSwtMS4yNTI3NSAwLC0wLjI5Nzg5IDIuMTUxMzUsLTcuNTg0ODcgNC43ODA3OCwtMTYuMTkzMjggOC40OTIwOSwtMjcuODAyMDEgMTIuMjEzMzQsLTQwLjQxNjI5IDIxLjEzNzQ3LC03MS42NTE2NiA0LjgxODkxLC0xNi44NjY2NyAxMS4yMzUwMiwtMzkuMTg1IDE0LjI1ODAyLC00OS41OTYzMDEgNS4xMjgwMywtMTcuNjYxMDMgNS43NDc2MywtMjMuMDcwMzcgMi42NDI1MywtMjMuMDcwMzcgLTEuODQ4ODcsMCAtNC4wNzA0OCw2LjkwODI5MyAtMTYuNzIyNDMsNTIuMDAwMDAxIC0yMS43ODk3NSw3Ny42NTg5NiAtMjAuODA4MDYsNzQuNzQzOTMgLTI2Ljg0Nzk0LDc5LjcyMjUxIC03LjU5MjUsNi4yNTgzOCAtMjUuMDM5MTYsMTQuODI1MjQgLTM2LjEwODU2LDE3LjczMDQ0IC0xNy4wOTQ3LDQuNDg2NTYgLTMzLjQxMDU5OSwzLjg2NzI0IC01My4xMTY3NjUsLTIuMDE2MjIgLTE4LjU2OTI0MiwtNS41NDQwMyAtMjMuMTQyNjYyLC01LjgwMjg0IC0zMy42Mzk3NTQsLTEuOTAzNyAtNS44NzU0MjQsMi4xODI0MiAtOS44NjQxNTIsNS4wNDM2MyAtMTYuNzE2Njg0LDExLjk5MTI3IC00Ljk1LDUuMDE4NyAtOS4wMDAwMDAxLDEwLjAyODg0IC05LjAwMDAwMDEsMTEuMTMzNjQgMCwxLjc1MTc0IDUuOTI3NjkyMSwyLjAwMjk5IDQ2LjMzMzMzNTEsMS45NjM4MyAyNS40ODMzMzQsLTAuMDI0NyA1Mi4zMzMzMzgsLTAuNTk5NjkgNTkuNjY2NjY4LC0xLjI3Nzc3IHogTSAyNTIuNjk1MTMsMTA0LjYzNzA4IGMgMTIuMTgyNjcsLTMuNDg2NTEgMTUuNzczMDQsLTcuODk1NTAzIDkuNjM4MjEsLTExLjgzNTc3MyAtMTAuMTkyOTYsLTYuNTQ2NzI2IC0zNi4xOTg0OSwtMS43NzMwMSAtNDEuMTk0MzYsNy41NjE4NjMgLTEuMjU1NiwyLjM0NjEgLTAuOTg2OTgsMy4yMDM3IDEuNjgzNTMsNS4zNzUgMi42OTQ3MSwyLjE5MDk4IDQuNTk5OTEsMi40NzY5MSAxMi41MzkyOCwxLjg4MTg5IDUuMTQ4OTksLTAuMzg1OSAxMi45NDg5OSwtMS43MjgyNCAxNy4zMzMzNCwtMi45ODI5OCB6Ii8%2BPC9zdmc%2B)
 
 ## Projects
 
