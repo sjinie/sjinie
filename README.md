@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
-- `12.09` [orca-dev](https://github.com/sjinie/orca-dev) PR 진행 중 #6: [refactor: Coordinator가 Planner를 띄우는 세션 분리, 실패 한도와 캐시 규칙 추가](https://github.com/sjinie/orca-dev/pull/6)
+- `12.09` [orca-dev](https://github.com/sjinie/orca-dev) PR 진행 중 #7: [refactor: 역할 프롬프트를 지시서에 복사하지 않고 경로로 가리키고, 세션별 컨텍스트를 줄임](https://github.com/sjinie/orca-dev/pull/7)
+- `12.09` [orca-dev](https://github.com/sjinie/orca-dev) PR 병합 #6: [refactor: Coordinator가 Planner를 띄우는 세션 분리, 실패 한도와 캐시 규칙 추가](https://github.com/sjinie/orca-dev/pull/6)
 - `12.08` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #27: [docs(readme): 대시보드 캡처를 2026-12-08b 운영 화면으로 교체](https://github.com/sjinie/Coffee_Price_Prediction/pull/27)
+- `12.08` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 11건: [chore(orca): add worktree setup and archive hooks](https://github.com/sjinie/Coffee_Price_Prediction/commit/2b95d385fdebc99d84270839d4c0657a84a0d3b9)
 - `12.08` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #26: [feat(model): PR #25 후속 보강·뉴스 피처 검증·2022–2026 평가 전환 및 자동 신호 복구](https://github.com/sjinie/Coffee_Price_Prediction/pull/26)
 - `12.08` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #19: [docs(readme): 비실무 면접관도 읽을 수 있게 쉬운 말과 핵심 문장 중심으로 다시 씀](https://github.com/sjinie/Coffee_Price_Prediction/pull/19)
-- `12.08` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #25: [feat(model): 20·60·120일 지평 재편 및 압축 서빙 모델(2026-12-08) 적용](https://github.com/sjinie/Coffee_Price_Prediction/pull/25)
-- `12.07` [orca-dev](https://github.com/sjinie/orca-dev) 커밋 6건: [fix(review): 회귀·데이터 손실·보안은 명세 밖이어도 차단으로 명시](https://github.com/sjinie/orca-dev/commit/3e5901b13231afb5c0d69a3035084d6179953f98)
 - `12.07` [weather-rag](https://github.com/sjinie/weather-rag) 커밋 25건: [docs: 문장부호와 번역투를 줄여 문서를 다시 다듬는다](https://github.com/sjinie/weather-rag/commit/442f600544628b8e733cd9668fccddc1778abf25)
 - `12.07` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 78건: [docs: Run 4의 PR 리뷰와 루프 3을 기록과 문서에 적는다](https://github.com/sjinie/Coffee_Price_Prediction/commit/88a79f3e389af45ab725583dfe813c0ee1425ea1)
 <!--END_SECTION:activity-->
