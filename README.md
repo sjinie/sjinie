@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
-- `12.10` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #12: [feat(wiki): add nightly dreaming with proposal branching and dag (T15)](https://github.com/3-Way-Merge/wikify/pull/12)
-- `12.10` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #11: [feat(wiki): add version list, rollback and schema create api (T18)](https://github.com/3-Way-Merge/wikify/pull/11)
-- `12.10` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #10: [feat(wiki): add compile, wiki page list, detail and edit api (T10)](https://github.com/3-Way-Merge/wikify/pull/10)
-- `12.10` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #9: [feat(wiki): add compile pipeline with citation verification (T09)](https://github.com/3-Way-Merge/wikify/pull/9)
-- `12.10` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #22: [chore: split llm and embedding provider keys (T02)](https://github.com/3-Way-Merge/wikify/pull/22)
-- `12.10` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #21: [feat(wiki): return 503 when the llm provider is unavailable (T10)](https://github.com/3-Way-Merge/wikify/pull/21)
-- `12.10` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #20: [docs(wiki): add handoff notes for wiki, dags and seeds (T27)](https://github.com/3-Way-Merge/wikify/pull/20)
-- `12.10` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #19: [feat(wiki): replay recorded llm outputs in mock mode (T13)](https://github.com/3-Way-Merge/wikify/pull/19)
+- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 진행 중 #31: [feat(frontend): 첫 화면 아래 "분석 한눈에"와 날짜순 결정 기록](https://github.com/sjinie/Coffee_Price_Prediction/pull/31)
+- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 진행 중 #30: [docs: 실험 원장(실험 22개의 가설·결과·결정·이유)과 README 한 장 요약](https://github.com/sjinie/Coffee_Price_Prediction/pull/30)
+- `12.11` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #28: [feat(wiki): add a no-wiki seed and it01 smoke commands](https://github.com/3-Way-Merge/wikify/pull/28)
+- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 진행 중 #29: [feat: 기후·거시 영향 요인 교차 확인(노트북 26)과 고전 시계열 모형 비교(노트북 27)](https://github.com/sjinie/Coffee_Price_Prediction/pull/29)
+- `12.11` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #27: [docs: sync proposal statuses and proposal api examples](https://github.com/3-Way-Merge/wikify/pull/27)
+- `12.11` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #23: [feat(wiki): add demo llm recordings and guard their replay](https://github.com/3-Way-Merge/wikify/pull/23)
+- `12.11` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #22: [chore: split llm and embedding provider keys (T02)](https://github.com/3-Way-Merge/wikify/pull/22)
+- `12.10` [orca-dev](https://github.com/sjinie/orca-dev) 커밋 3건: [docs(skill): shorten the review-report saving rule](https://github.com/sjinie/orca-dev/commit/461a88f1a8bb3ff80496ab904dacec9c7e8955f9)
 <!--END_SECTION:activity-->
