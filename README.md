@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
-- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 진행 중 #31: [feat(frontend): 첫 화면 아래 "분석 한눈에"와 날짜순 결정 기록](https://github.com/sjinie/Coffee_Price_Prediction/pull/31)
-- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 진행 중 #30: [docs: 실험 원장(실험 22개의 가설·결과·결정·이유)과 README 한 장 요약](https://github.com/sjinie/Coffee_Price_Prediction/pull/30)
-- `12.11` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #28: [feat(wiki): add a no-wiki seed and it01 smoke commands](https://github.com/3-Way-Merge/wikify/pull/28)
-- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 진행 중 #29: [feat: 기후·거시 영향 요인 교차 확인(노트북 26)과 고전 시계열 모형 비교(노트북 27)](https://github.com/sjinie/Coffee_Price_Prediction/pull/29)
-- `12.11` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #27: [docs: sync proposal statuses and proposal api examples](https://github.com/3-Way-Merge/wikify/pull/27)
-- `12.11` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #23: [feat(wiki): add demo llm recordings and guard their replay](https://github.com/3-Way-Merge/wikify/pull/23)
-- `12.11` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #22: [chore: split llm and embedding provider keys (T02)](https://github.com/3-Way-Merge/wikify/pull/22)
-- `12.10` [orca-dev](https://github.com/sjinie/orca-dev) 커밋 3건: [docs(skill): shorten the review-report saving rule](https://github.com/sjinie/orca-dev/commit/461a88f1a8bb3ff80496ab904dacec9c7e8955f9)
+- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #33: [feat(notebooks): 학습 마감 연장 검증(노트북 29) — 매년 재학습도 더 정확하지 않아 동결 유지](https://github.com/sjinie/Coffee_Price_Prediction/pull/33)
+- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #32: [feat(notebooks): 범위 폭을 GARCH로 바꾼 시험(노트북 28) — 탐색 통과, 평가 탈락으로 현행 유지](https://github.com/sjinie/Coffee_Price_Prediction/pull/32)
+- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 13건: [fix(docs): README 3장과 화면 변동성 설명에서 연구용 HAR 성적을 서빙 폭으로 읽히게 하던 문장을 고친다](https://github.com/sjinie/Coffee_Price_Prediction/commit/f4d0bdef9e5f395a336802bfb9d9111019b5b59a)
+- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #34: [feat(notebooks): 확정 오차 온라인 보정(노트북 30) — 더 나빠 미채택, 평가 구간 개선 시도 중단](https://github.com/sjinie/Coffee_Price_Prediction/pull/34)
+- `12.11` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 5건: [fix(wiki): replay llm recordings only for the schema they used](https://github.com/3-Way-Merge/wikify/commit/04a47d44ec10d715fd2b1973490de6cc1778eb58)
+- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #35: [fix(docs): #29·#30 병합 뒤 재검증에서 찾은 HAR 표기·가설 요약 불일치를 고친다](https://github.com/sjinie/Coffee_Price_Prediction/pull/35)
+- `12.11` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #35: [feat(wiki): run subscription plans through the official cli](https://github.com/3-Way-Merge/wikify/pull/35)
+- `12.10` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 11건: [docs(docs): use recorded llm results in the demo script](https://github.com/3-Way-Merge/wikify/commit/00242e125f668419053b1b6f20ed88893f09a6f2)
 <!--END_SECTION:activity-->
