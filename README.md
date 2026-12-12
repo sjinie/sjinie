@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
-- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #33: [feat(notebooks): 학습 마감 연장 검증(노트북 29) — 매년 재학습도 더 정확하지 않아 동결 유지](https://github.com/sjinie/Coffee_Price_Prediction/pull/33)
-- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #32: [feat(notebooks): 범위 폭을 GARCH로 바꾼 시험(노트북 28) — 탐색 통과, 평가 탈락으로 현행 유지](https://github.com/sjinie/Coffee_Price_Prediction/pull/32)
-- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 13건: [fix(docs): README 3장과 화면 변동성 설명에서 연구용 HAR 성적을 서빙 폭으로 읽히게 하던 문장을 고친다](https://github.com/sjinie/Coffee_Price_Prediction/commit/f4d0bdef9e5f395a336802bfb9d9111019b5b59a)
-- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #34: [feat(notebooks): 확정 오차 온라인 보정(노트북 30) — 더 나빠 미채택, 평가 구간 개선 시도 중단](https://github.com/sjinie/Coffee_Price_Prediction/pull/34)
-- `12.11` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 5건: [fix(wiki): replay llm recordings only for the schema they used](https://github.com/3-Way-Merge/wikify/commit/04a47d44ec10d715fd2b1973490de6cc1778eb58)
-- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #35: [fix(docs): #29·#30 병합 뒤 재검증에서 찾은 HAR 표기·가설 요약 불일치를 고친다](https://github.com/sjinie/Coffee_Price_Prediction/pull/35)
-- `12.11` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #35: [feat(wiki): run subscription plans through the official cli](https://github.com/3-Way-Merge/wikify/pull/35)
-- `12.10` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 11건: [docs(docs): use recorded llm results in the demo script](https://github.com/3-Way-Merge/wikify/commit/00242e125f668419053b1b6f20ed88893f09a6f2)
+- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #33: [docs(docs): adopt adr 0001 retrieval supplements into the spec](https://github.com/3-Way-Merge/wikify/pull/33)
+- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #36: [fix(collector): address the #24 review blockers and followups](https://github.com/3-Way-Merge/wikify/pull/36)
+- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #32: [fix(wiki): close three spec gaps found in the plan-vs-code audit](https://github.com/3-Way-Merge/wikify/pull/32)
+- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #31: [feat(wiki): support the ssafy gms gateway for llm and embeddings](https://github.com/3-Way-Merge/wikify/pull/31)
+- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #30: [docs: record adr for the wiki retrieval design](https://github.com/3-Way-Merge/wikify/pull/30)
+- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #29: [test(wiki): cover spec rules for relations, compile 400 and dreaming](https://github.com/3-Way-Merge/wikify/pull/29)
+- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 16건: [docs(docs): sync stale model, alert and example facts with the code](https://github.com/3-Way-Merge/wikify/commit/e9965d2b94b691421119ec6c886d8888051290b3)
+- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 25건: [fix(frontend): GARCH 폭 판정을 평가 20·60일 미확인으로 한정한다](https://github.com/sjinie/Coffee_Price_Prediction/commit/3e58b22e0bde032fff85e72cea267e383e075783)
 <!--END_SECTION:activity-->
