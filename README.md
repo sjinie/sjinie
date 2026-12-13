@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
+- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #39: [docs: align the proposal example and seed notes with the demo scenario](https://github.com/3-Way-Merge/wikify/pull/39)
+- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #38: [fix(wiki): block bulk update and delete on wiki history rows](https://github.com/3-Way-Merge/wikify/pull/38)
+- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #37: [feat(wiki): refuse to start with placeholder secrets when debug is off](https://github.com/3-Way-Merge/wikify/pull/37)
+- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 22건: [fix(wiki): reject non-finite rag score thresholds at startup](https://github.com/3-Way-Merge/wikify/commit/0c5880b8cefb455b6ba77b88c24ebadab43c5a53)
 - `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #33: [docs(docs): adopt adr 0001 retrieval supplements into the spec](https://github.com/3-Way-Merge/wikify/pull/33)
 - `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #36: [fix(collector): address the #24 review blockers and followups](https://github.com/3-Way-Merge/wikify/pull/36)
 - `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #32: [fix(wiki): close three spec gaps found in the plan-vs-code audit](https://github.com/3-Way-Merge/wikify/pull/32)
-- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #31: [feat(wiki): support the ssafy gms gateway for llm and embeddings](https://github.com/3-Way-Merge/wikify/pull/31)
-- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #30: [docs: record adr for the wiki retrieval design](https://github.com/3-Way-Merge/wikify/pull/30)
-- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #29: [test(wiki): cover spec rules for relations, compile 400 and dreaming](https://github.com/3-Way-Merge/wikify/pull/29)
-- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 16건: [docs(docs): sync stale model, alert and example facts with the code](https://github.com/3-Way-Merge/wikify/commit/e9965d2b94b691421119ec6c886d8888051290b3)
-- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 25건: [fix(frontend): GARCH 폭 판정을 평가 20·60일 미확인으로 한정한다](https://github.com/sjinie/Coffee_Price_Prediction/commit/3e58b22e0bde032fff85e72cea267e383e075783)
+- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 29건: [fix(docs): 원장 실험 20의 HAR 수치에 연구용 기준선 이름을 붙이고 개발 기록 건수를 뺀다](https://github.com/sjinie/Coffee_Price_Prediction/commit/1694b5163568384e2c042cc248758c598254bdc4)
 <!--END_SECTION:activity-->
