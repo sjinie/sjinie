@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
-- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #39: [docs: align the proposal example and seed notes with the demo scenario](https://github.com/3-Way-Merge/wikify/pull/39)
-- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #38: [fix(wiki): block bulk update and delete on wiki history rows](https://github.com/3-Way-Merge/wikify/pull/38)
-- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #37: [feat(wiki): refuse to start with placeholder secrets when debug is off](https://github.com/3-Way-Merge/wikify/pull/37)
-- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 22건: [fix(wiki): reject non-finite rag score thresholds at startup](https://github.com/3-Way-Merge/wikify/commit/0c5880b8cefb455b6ba77b88c24ebadab43c5a53)
-- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #33: [docs(docs): adopt adr 0001 retrieval supplements into the spec](https://github.com/3-Way-Merge/wikify/pull/33)
-- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #36: [fix(collector): address the #24 review blockers and followups](https://github.com/3-Way-Merge/wikify/pull/36)
-- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #32: [fix(wiki): close three spec gaps found in the plan-vs-code audit](https://github.com/3-Way-Merge/wikify/pull/32)
-- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 29건: [fix(docs): 원장 실험 20의 HAR 수치에 연구용 기준선 이름을 붙이고 개발 기록 건수를 뺀다](https://github.com/sjinie/Coffee_Price_Prediction/commit/1694b5163568384e2c042cc248758c598254bdc4)
+- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #26: [feat: route collector api under /api/](https://github.com/3-Way-Merge/wikify/pull/26)
+- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #36: [fix(collector): address the #24 review blockers and followups](https://github.com/3-Way-Merge/wikify/pull/36)
+- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #39: [docs: align the proposal example and seed notes with the demo scenario](https://github.com/3-Way-Merge/wikify/pull/39)
+- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #38: [fix(wiki): block bulk update and delete on wiki history rows](https://github.com/3-Way-Merge/wikify/pull/38)
+- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #37: [feat(wiki): refuse to start with placeholder secrets when debug is off](https://github.com/3-Way-Merge/wikify/pull/37)
+- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 28건: [docs: replace removed llm env names in readmes and proposal](https://github.com/3-Way-Merge/wikify/commit/1f438de5249aba7f6e0c332a22b76be4c57c69d4)
+- `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 25건: [docs(wiki): add it01 smoke commands and refresh the handoff note](https://github.com/3-Way-Merge/wikify/commit/1c58416bb025e11e6651d3e9fd02b4086022523b)
+- `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 52건: [fix(docs): 노트북 29의 적중률 차이를 평가 구간에만 한정하지 않는다](https://github.com/sjinie/Coffee_Price_Prediction/commit/aff08c77d20877a0775a60d22bc786ce361b316e)
 <!--END_SECTION:activity-->
