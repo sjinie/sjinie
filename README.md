@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
+- `12.14` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #41: [refactor(T15): Dreaming·Compaction 2단계 분리 및 MVP 코드 다이어트](https://github.com/3-Way-Merge/wikify/pull/41)
+- `12.14` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #40: [feat: mvp1 demo path and local markdown ingest (T21, T29)](https://github.com/3-Way-Merge/wikify/pull/40)
 - `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #26: [feat: route collector api under /api/](https://github.com/3-Way-Merge/wikify/pull/26)
 - `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #36: [fix(collector): address the #24 review blockers and followups](https://github.com/3-Way-Merge/wikify/pull/36)
+- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 73건: [docs(docs): note that seed wiki headings do not follow the preset toc](https://github.com/3-Way-Merge/wikify/commit/adfab47b0e33e4fe245627f66b664928a0789752)
 - `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #39: [docs: align the proposal example and seed notes with the demo scenario](https://github.com/3-Way-Merge/wikify/pull/39)
-- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #38: [fix(wiki): block bulk update and delete on wiki history rows](https://github.com/3-Way-Merge/wikify/pull/38)
-- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #37: [feat(wiki): refuse to start with placeholder secrets when debug is off](https://github.com/3-Way-Merge/wikify/pull/37)
-- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 28건: [docs: replace removed llm env names in readmes and proposal](https://github.com/3-Way-Merge/wikify/commit/1f438de5249aba7f6e0c332a22b76be4c57c69d4)
 - `12.12` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 25건: [docs(wiki): add it01 smoke commands and refresh the handoff note](https://github.com/3-Way-Merge/wikify/commit/1c58416bb025e11e6651d3e9fd02b4086022523b)
 - `12.11` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 52건: [fix(docs): 노트북 29의 적중률 차이를 평가 구간에만 한정하지 않는다](https://github.com/sjinie/Coffee_Price_Prediction/commit/aff08c77d20877a0775a60d22bc786ce361b316e)
 <!--END_SECTION:activity-->
