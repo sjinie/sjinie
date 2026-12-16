@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
-- `12.15` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #59: [feat(search\_rag): add local qwen3 embedding backend](https://github.com/3-Way-Merge/wikify/pull/59)
+- `12.16` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #63: [feat(infra): build and verify Wikify installers for three OSes (T25)](https://github.com/3-Way-Merge/wikify/pull/63)
+- `12.16` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #62: [feat(collector): collect Notion child pages as separate sources](https://github.com/3-Way-Merge/wikify/pull/62)
+- `12.16` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #61: [feat(frontend): add app icon, loading skeletons and first-run onboarding](https://github.com/3-Way-Merge/wikify/pull/61)
+- `12.16` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #60: [feat(infra): add tauri v2 desktop shell with django sidecar (M4)](https://github.com/3-Way-Merge/wikify/pull/60)
+- `12.15` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #59: [feat(search\_rag): add local qwen3 embedding backend](https://github.com/3-Way-Merge/wikify/pull/59)
 - `12.15` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #58: [feat(collector): skip unchanged notion pages and split access errors](https://github.com/3-Way-Merge/wikify/pull/58)
 - `12.15` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #57: [feat: M1 real-key write pipeline E2E, asymmetric embedding split, and full list ](https://github.com/3-Way-Merge/wikify/pull/57)
-- `12.15` [orca-dev](https://github.com/sjinie/orca-dev) PR 병합 #9: [묻지 않고 수준을 가르고, 인터뷰를 좁히고, 덜어내는 리뷰로 바꾼다](https://github.com/sjinie/orca-dev/pull/9)
-- `12.14` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #41: [refactor(T15): 로컬 2컨테이너 단순화, Compaction·ES 하이브리드 RAG 및 데스크톱 로드맵](https://github.com/3-Way-Merge/wikify/pull/41)
-- `12.14` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 80건: [docs(collector): update the local folder notes for the review fixes](https://github.com/3-Way-Merge/wikify/commit/94799bf9437d09ba6bdd8559bb0eb95492f74abb)
-- `12.14` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #40: [feat: mvp1 demo path and local markdown ingest (T21, T29)](https://github.com/3-Way-Merge/wikify/pull/40)
-- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 73건: [docs(docs): note that seed wiki headings do not follow the preset toc](https://github.com/3-Way-Merge/wikify/commit/adfab47b0e33e4fe245627f66b664928a0789752)
+- `12.15` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 1건: [docs: add anti-overengineering rules to agents guide](https://github.com/3-Way-Merge/wikify/commit/d964d13f985ed5d364fb9cf700cc55342f239e57)
 <!--END_SECTION:activity-->
