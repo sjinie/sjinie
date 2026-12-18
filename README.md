@@ -70,10 +70,10 @@
 <!--START_SECTION:activity-->
 - `12.18` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 13건: [docs(docs): record the windows real-device run and race fix check](https://github.com/3-Way-Merge/wikify/commit/e7faa36ec64cf77f8468c50a04511e1fb5158fd9)
 - `12.18` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #64: [feat(infra)!: run wikify standalone on sqlite without docker (T28)](https://github.com/3-Way-Merge/wikify/pull/64)
+- `12.18` [orca-dev](https://github.com/sjinie/orca-dev) 커밋 7건: [refactor(skill): shrink the always-loaded docs and move review limits to the rev](https://github.com/sjinie/orca-dev/commit/ad3170d9e22b4a0e61c936efac4ad94936967489)
 - `12.18` [orca-dev](https://github.com/sjinie/orca-dev) PR 병합 #10: [feat(review): 만들어 낸 지적을 고치느라 구현이 불어나지 않게 한다](https://github.com/sjinie/orca-dev/pull/10)
 - `12.17` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 13건: [docs(docs): refine mvp2 roadmap from plan review](https://github.com/3-Way-Merge/wikify/commit/06356274b14a86a8dc913070994cfd8693e539ad)
 - `12.17` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #63: [feat(infra): build and verify Wikify installers for three OSes (T25)](https://github.com/3-Way-Merge/wikify/pull/63)
-- `12.16` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #62: [feat(collector): collect Notion child pages as separate sources](https://github.com/3-Way-Merge/wikify/pull/62)
 - `12.16` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 2건: [feat(collector): collect Notion child pages as separate sources](https://github.com/3-Way-Merge/wikify/commit/cdabd7ad76d59792a04339b3f4d1a5219d42ea07)
 - `12.15` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 16건: [docs: correct local latency figures and threshold wording](https://github.com/3-Way-Merge/wikify/commit/7f35ae505c458945ac6be05ac9980848dd34a568)
 <!--END_SECTION:activity-->
