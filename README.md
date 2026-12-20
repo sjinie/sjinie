@@ -69,8 +69,8 @@
 
 <!--START_SECTION:activity-->
 - `12.19` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #66: [chore(infra): publish installer prereleases on every merge to main (T25)](https://github.com/3-Way-Merge/wikify/pull/66)
-- `12.19` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 30건: [docs(docs): state the measured verdicts in the adr 0007 title](https://github.com/3-Way-Merge/wikify/commit/d61bd126e323b8e64d6ba509e02e60ec1511704f)
 - `12.19` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #65: [feat(search\_rag): add source drilldown rag and gold vs bronze eval (T29)](https://github.com/3-Way-Merge/wikify/pull/65)
+- `12.19` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 30건: [docs(docs): state the measured verdicts in the adr 0007 title](https://github.com/3-Way-Merge/wikify/commit/d61bd126e323b8e64d6ba509e02e60ec1511704f)
 - `12.18` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #64: [feat(infra)!: run wikify standalone on sqlite without docker (T28)](https://github.com/3-Way-Merge/wikify/pull/64)
 - `12.18` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 13건: [docs(docs): record the windows real-device run and race fix check](https://github.com/3-Way-Merge/wikify/commit/e7faa36ec64cf77f8468c50a04511e1fb5158fd9)
 - `12.18` [orca-dev](https://github.com/sjinie/orca-dev) PR 병합 #10: [feat(review): 만들어 낸 지적을 고치느라 구현이 불어나지 않게 한다](https://github.com/sjinie/orca-dev/pull/10)
