@@ -68,6 +68,7 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
+- `12.21` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #69: [feat(collector): delete unused sources and propose cited page rebuilds (T32)](https://github.com/3-Way-Merge/wikify/pull/69)
 - `12.21` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #68: [feat: add selective Notion import and desktop wiki workflows (T30)](https://github.com/3-Way-Merge/wikify/pull/68)
 - `12.19` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 32건: [chore(infra): publish installer prereleases on every merge to main](https://github.com/3-Way-Merge/wikify/commit/94ee9568059c2f04fa0f93bc5b08b5ebbc73acff)
 - `12.19` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #66: [chore(infra): publish installer prereleases on every merge to main (T25)](https://github.com/3-Way-Merge/wikify/pull/66)
@@ -75,5 +76,4 @@
 - `12.18` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #64: [feat(infra)!: run wikify standalone on sqlite without docker (T28)](https://github.com/3-Way-Merge/wikify/pull/64)
 - `12.18` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 13건: [docs(docs): record the windows real-device run and race fix check](https://github.com/3-Way-Merge/wikify/commit/e7faa36ec64cf77f8468c50a04511e1fb5158fd9)
 - `12.18` [orca-dev](https://github.com/sjinie/orca-dev) 커밋 7건: [refactor(skill): shrink the always-loaded docs and move review limits to the rev](https://github.com/sjinie/orca-dev/commit/ad3170d9e22b4a0e61c936efac4ad94936967489)
-- `12.17` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 13건: [docs(docs): refine mvp2 roadmap from plan review](https://github.com/3-Way-Merge/wikify/commit/06356274b14a86a8dc913070994cfd8693e539ad)
 <!--END_SECTION:activity-->
