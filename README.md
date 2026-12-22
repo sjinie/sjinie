@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
-- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #82: [feat(wiki): harden m9 dreaming tracking and preserve user memos](https://github.com/3-Way-Merge/wikify/pull/82)
-- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #81: [fix(wiki): harden citation verification and use short chunk aliases](https://github.com/3-Way-Merge/wikify/pull/81)
-- `12.21` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #79: [fix(wiki): hide or purge wiki pages left with no source on delete](https://github.com/3-Way-Merge/wikify/pull/79)
-- `12.21` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #80: [feat(wiki): track source changes and protect user-edited sentences in dreaming (](https://github.com/3-Way-Merge/wikify/pull/80)
-- `12.21` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #76: [feat: tune and edit wiki schemas, retry notion 429 (T38)](https://github.com/3-Way-Merge/wikify/pull/76)
-- `12.21` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #77: [chore(infra): bump patch version per release and skip docs-only pushes (T25)](https://github.com/3-Way-Merge/wikify/pull/77)
-- `12.21` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #70: [fix(collector): preview and collect notion database rows without cap](https://github.com/3-Way-Merge/wikify/pull/70)
-- `12.21` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #69: [feat(collector): delete unused sources and propose cited page rebuilds (T32)](https://github.com/3-Way-Merge/wikify/pull/69)
+- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #88: [docs(docs): finalize 6-node parallel dag plan for m9.6 to m11](https://github.com/3-Way-Merge/wikify/pull/88)
+- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #87: [docs(docs): record v0.1.8 real-app run of the full reset](https://github.com/3-Way-Merge/wikify/pull/87)
+- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #86: [feat: wipe app data on full reset](https://github.com/3-Way-Merge/wikify/pull/86)
+- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #85: [docs: drop stale handoff sections from module readmes](https://github.com/3-Way-Merge/wikify/pull/85)
+- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #84: [docs(docs): record v0.1.7 real-key desktop run for \[^n\] markers](https://github.com/3-Way-Merge/wikify/pull/84)
+- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #83: [fix!: mark wiki citations as \[^n\], drop local rescan prefilter](https://github.com/3-Way-Merge/wikify/pull/83)
+- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 8건: [refactor(wiki): reuse shared table separator pattern in compaction](https://github.com/3-Way-Merge/wikify/commit/1e0a1d1436223c44778d215ef19ce88084c46d41)
+- `12.21` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 24건: [docs(docs): record M8 settings reset and review recheck](https://github.com/3-Way-Merge/wikify/commit/71c97ffe32eec1229cb783ed6715ec141fb4dca2)
 <!--END_SECTION:activity-->
