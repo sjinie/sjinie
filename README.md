@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
-- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #88: [docs(docs): finalize 6-node parallel dag plan for m9.6 to m11](https://github.com/3-Way-Merge/wikify/pull/88)
-- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #87: [docs(docs): record v0.1.8 real-app run of the full reset](https://github.com/3-Way-Merge/wikify/pull/87)
-- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #86: [feat: wipe app data on full reset](https://github.com/3-Way-Merge/wikify/pull/86)
-- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #85: [docs: drop stale handoff sections from module readmes](https://github.com/3-Way-Merge/wikify/pull/85)
-- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #84: [docs(docs): record v0.1.7 real-key desktop run for \[^n\] markers](https://github.com/3-Way-Merge/wikify/pull/84)
-- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #83: [fix!: mark wiki citations as \[^n\], drop local rescan prefilter](https://github.com/3-Way-Merge/wikify/pull/83)
-- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 8건: [refactor(wiki): reuse shared table separator pattern in compaction](https://github.com/3-Way-Merge/wikify/commit/1e0a1d1436223c44778d215ef19ce88084c46d41)
-- `12.21` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 24건: [docs(docs): record M8 settings reset and review recheck](https://github.com/3-Way-Merge/wikify/commit/71c97ffe32eec1229cb783ed6715ec141fb4dca2)
+- `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #48: [docs(schema): 지운 표를 가리키는 주석을 고친다](https://github.com/sjinie/Coffee_Price_Prediction/pull/48)
+- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #96: [feat: add daily run settings and keep the notion token on desktop (T46)](https://github.com/3-Way-Merge/wikify/pull/96)
+- `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #47: [docs: 흐름도와 문서를 지금 코드에 맞추고 문장을 다듬는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/47)
+- `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #46: [docs(news): Decision 모델 비교와 사후 비교, 묶어 묻기 실험을 남긴다](https://github.com/sjinie/Coffee_Price_Prediction/pull/46)
+- `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #45: [chore: 개인 작업 도구의 설정을 저장소에서 빼고 맡은 일을 README에 적는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/45)
+- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #95: [feat: run topics and dreaming daily and catch up missed days (T45)](https://github.com/3-Way-Merge/wikify/pull/95)
+- `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #44: [fix(frontend): 뉴스 제목을 두 기간에 모두 맞는 말로 바꾼다](https://github.com/sjinie/Coffee_Price_Prediction/pull/44)
+- `12.21` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 43건: [test(collector): assert token stays hidden on notion 429 failures](https://github.com/3-Way-Merge/wikify/commit/ae5aee22a0b9e80e6fd350d804f17f23a2da8e31)
 <!--END_SECTION:activity-->
