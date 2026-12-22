@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
+- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #98: [fix(collector): resolve four issues found in the v0.1.13 app check](https://github.com/3-Way-Merge/wikify/pull/98)
+- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #97: [docs(docs): record the v0.1.13 desktop verification](https://github.com/3-Way-Merge/wikify/pull/97)
+- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #99: [feat(frontend): fit the layout to the window and highlight chat](https://github.com/3-Way-Merge/wikify/pull/99)
 - `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #48: [docs(schema): 지운 표를 가리키는 주석을 고친다](https://github.com/sjinie/Coffee_Price_Prediction/pull/48)
 - `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #96: [feat: add daily run settings and keep the notion token on desktop (T46)](https://github.com/3-Way-Merge/wikify/pull/96)
-- `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #47: [docs: 흐름도와 문서를 지금 코드에 맞추고 문장을 다듬는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/47)
-- `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #46: [docs(news): Decision 모델 비교와 사후 비교, 묶어 묻기 실험을 남긴다](https://github.com/sjinie/Coffee_Price_Prediction/pull/46)
-- `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #45: [chore: 개인 작업 도구의 설정을 저장소에서 빼고 맡은 일을 README에 적는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/45)
-- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #95: [feat: run topics and dreaming daily and catch up missed days (T45)](https://github.com/3-Way-Merge/wikify/pull/95)
-- `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #44: [fix(frontend): 뉴스 제목을 두 기간에 모두 맞는 말로 바꾼다](https://github.com/sjinie/Coffee_Price_Prediction/pull/44)
+- `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 16건: [docs(schema): 지운 표를 가리키는 주석을 고친다](https://github.com/sjinie/Coffee_Price_Prediction/commit/3e075d8bc537604e6c179ce935c89bdb4606d472)
+- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 20건: [docs(docs): limit wiki history deletion ban to automatic paths](https://github.com/3-Way-Merge/wikify/commit/423750a102c92faf4ab72bf3497d14546a3fdca8)
 - `12.21` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 43건: [test(collector): assert token stays hidden on notion 429 failures](https://github.com/3-Way-Merge/wikify/commit/ae5aee22a0b9e80e6fd350d804f17f23a2da8e31)
 <!--END_SECTION:activity-->
