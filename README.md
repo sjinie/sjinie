@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
-- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #103: [feat(wiki): add enriched summary depth with a separate supplement](https://github.com/3-Way-Merge/wikify/pull/103)
-- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #102: [fix(collector): name untitled notion child pages in preview](https://github.com/3-Way-Merge/wikify/pull/102)
-- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 4건: [docs(docs): stop the windows backup when the work folder exists](https://github.com/3-Way-Merge/wikify/commit/e2bd81fa223767ae760422ac045eb7071dc30387)
+- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #103: [feat(wiki): add enriched summary depth with a separate supplement](https://github.com/3-Way-Merge/wikify/pull/103)
+- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #102: [fix(collector): name untitled notion child pages in preview](https://github.com/3-Way-Merge/wikify/pull/102)
+- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 17건: [fix(collector): keep unknown entity names in topic titles](https://github.com/3-Way-Merge/wikify/commit/f4c42311ecb0b847d67e70e184d13d987e6b3f09)
+- `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 2건: [docs(schema): 지운 표를 가리키는 주석을 고친다](https://github.com/sjinie/Coffee_Price_Prediction/commit/3e075d8bc537604e6c179ce935c89bdb4606d472)
 - `12.14` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #40: [feat: mvp1 demo path and local markdown ingest (T21, T29)](https://github.com/3-Way-Merge/wikify/pull/40)
 - `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #39: [docs: align the proposal example and seed notes with the demo scenario](https://github.com/3-Way-Merge/wikify/pull/39)
 - `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #38: [fix(wiki): block bulk update and delete on wiki history rows](https://github.com/3-Way-Merge/wikify/pull/38)
 - `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #37: [feat(wiki): refuse to start with placeholder secrets when debug is off](https://github.com/3-Way-Merge/wikify/pull/37)
-- `12.11` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #35: [feat(wiki): run subscription plans through the official cli](https://github.com/3-Way-Merge/wikify/pull/35)
 <!--END_SECTION:activity-->
