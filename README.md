@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
-- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #98: [fix(collector): resolve four issues found in the v0.1.13 app check](https://github.com/3-Way-Merge/wikify/pull/98)
-- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #97: [docs(docs): record the v0.1.13 desktop verification](https://github.com/3-Way-Merge/wikify/pull/97)
-- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #99: [feat(frontend): fit the layout to the window and highlight chat](https://github.com/3-Way-Merge/wikify/pull/99)
-- `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #48: [docs(schema): 지운 표를 가리키는 주석을 고친다](https://github.com/sjinie/Coffee_Price_Prediction/pull/48)
-- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #96: [feat: add daily run settings and keep the notion token on desktop (T46)](https://github.com/3-Way-Merge/wikify/pull/96)
-- `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 16건: [docs(schema): 지운 표를 가리키는 주석을 고친다](https://github.com/sjinie/Coffee_Price_Prediction/commit/3e075d8bc537604e6c179ce935c89bdb4606d472)
-- `12.22` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 20건: [docs(docs): limit wiki history deletion ban to automatic paths](https://github.com/3-Way-Merge/wikify/commit/423750a102c92faf4ab72bf3497d14546a3fdca8)
-- `12.21` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 43건: [test(collector): assert token stays hidden on notion 429 failures](https://github.com/3-Way-Merge/wikify/commit/ae5aee22a0b9e80e6fd350d804f17f23a2da8e31)
+- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #103: [feat(wiki): add enriched summary depth with a separate supplement](https://github.com/3-Way-Merge/wikify/pull/103)
+- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 진행 중 #102: [fix(collector): name untitled notion child pages in preview](https://github.com/3-Way-Merge/wikify/pull/102)
+- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 4건: [docs(docs): stop the windows backup when the work folder exists](https://github.com/3-Way-Merge/wikify/commit/e2bd81fa223767ae760422ac045eb7071dc30387)
+- `12.14` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #40: [feat: mvp1 demo path and local markdown ingest (T21, T29)](https://github.com/3-Way-Merge/wikify/pull/40)
+- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #39: [docs: align the proposal example and seed notes with the demo scenario](https://github.com/3-Way-Merge/wikify/pull/39)
+- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #38: [fix(wiki): block bulk update and delete on wiki history rows](https://github.com/3-Way-Merge/wikify/pull/38)
+- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #37: [feat(wiki): refuse to start with placeholder secrets when debug is off](https://github.com/3-Way-Merge/wikify/pull/37)
+- `12.11` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #35: [feat(wiki): run subscription plans through the official cli](https://github.com/3-Way-Merge/wikify/pull/35)
 <!--END_SECTION:activity-->
