@@ -68,8 +68,8 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
-- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 25건: [fix(wiki): strip every citation marker from the supplement](https://github.com/3-Way-Merge/wikify/commit/c244a16aab57ebc6d5ac958b0658effd2c87c0f3)
 - `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #103: [feat(wiki): add enriched summary depth with a separate supplement](https://github.com/3-Way-Merge/wikify/pull/103)
+- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 27건: [fix(collector): name untitled notion child pages in preview](https://github.com/3-Way-Merge/wikify/commit/42583ced583d674c50b8f38d549f5553eca9086f)
 - `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #102: [fix(collector): name untitled notion child pages in preview](https://github.com/3-Way-Merge/wikify/pull/102)
 - `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 13건: [test(frontend): 바꾼 문구에 맞춰 화면 테스트의 기대값을 고친다](https://github.com/sjinie/Coffee_Price_Prediction/commit/0e25509b8f083255b8e3a82641fb86b09d35df13)
 - `12.14` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #40: [feat: mvp1 demo path and local markdown ingest (T21, T29)](https://github.com/3-Way-Merge/wikify/pull/40)
