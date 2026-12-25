@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
-- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 진행 중 #54: [docs(analysis): 확률의 정확도를 두 기간 모두로 밝히고 그림과 문장을 맞춘다](https://github.com/sjinie/Coffee_Price_Prediction/pull/54)
-- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 진행 중 #53: [fix: 압축, 태블릿의 성적 그래프, 빈 뉴스 문구, DB 테스트의 안전장치를 고친다](https://github.com/sjinie/Coffee_Price_Prediction/pull/53)
-- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 진행 중 #52: [feat(pipeline): 매일의 배치에 SQL 품질 검사를 넣고 화면에 결과를 보인다](https://github.com/sjinie/Coffee_Price_Prediction/pull/52)
-- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #51: [fix(sources): 새해 첫 며칠에 FRED 수집이 멈추지 않게 한다](https://github.com/sjinie/Coffee_Price_Prediction/pull/51)
-- `12.25` [wikify](https://github.com/sjinie/wikify) PR 병합 #1: [chore: point repository links to the personal fork](https://github.com/sjinie/wikify/pull/1)
-- `12.25` [wikify](https://github.com/sjinie/wikify) 릴리스: [Wikify v0.1.9](https://github.com/sjinie/wikify/releases/tag/v0.1.9)
-- `12.25` [wikify](https://github.com/sjinie/wikify) 릴리스: [Wikify v0.1.8](https://github.com/sjinie/wikify/releases/tag/v0.1.8)
-- `12.25` [wikify](https://github.com/sjinie/wikify) 릴리스: [Wikify v0.1.7](https://github.com/sjinie/wikify/releases/tag/v0.1.7)
+- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #58: [docs(readme): 만든 사람을 첫 화면에 적는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/58)
+- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #57: [docs(readme): 무엇을 보고 무엇을 정했는지를 README의 중심에 둔다](https://github.com/sjinie/Coffee_Price_Prediction/pull/57)
+- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #56: [feat(frontend): 판단과 성적을 앞으로 올리고 겹치는 설명을 덜어 낸다](https://github.com/sjinie/Coffee_Price_Prediction/pull/56)
+- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #55: [docs: 첫 화면과 README에서 누가 무엇을 했는지 바로 보이게 한다](https://github.com/sjinie/Coffee_Price_Prediction/pull/55)
+- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #54: [docs(analysis): 확률의 정확도를 두 기간 모두로 밝히고 그림과 문장을 맞춘다](https://github.com/sjinie/Coffee_Price_Prediction/pull/54)
+- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #53: [fix: 압축, 태블릿의 성적 그래프, 빈 뉴스 문구, DB 테스트의 안전장치를 고친다](https://github.com/sjinie/Coffee_Price_Prediction/pull/53)
+- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 10건: [docs(pipeline): 품질 검사에 걸렸을 때 되돌리는 방법을 적는다](https://github.com/sjinie/Coffee_Price_Prediction/commit/9a6c92bd40cfc131ca4d8e0c76722e02d5ee2456)
+- `12.24` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 1건: [docs(docs): replace gold vs bronze eval with claude-haiku-5-5 run](https://github.com/3-Way-Merge/wikify/commit/4cc1465d912a65cb5c04fd7239590436af715d7a)
 <!--END_SECTION:activity-->
