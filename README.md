@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
-- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #103: [feat(wiki): add enriched summary depth with a separate supplement](https://github.com/3-Way-Merge/wikify/pull/103)
-- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 27건: [fix(collector): name untitled notion child pages in preview](https://github.com/3-Way-Merge/wikify/commit/42583ced583d674c50b8f38d549f5553eca9086f)
-- `12.23` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #102: [fix(collector): name untitled notion child pages in preview](https://github.com/3-Way-Merge/wikify/pull/102)
-- `12.22` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 13건: [test(frontend): 바꾼 문구에 맞춰 화면 테스트의 기대값을 고친다](https://github.com/sjinie/Coffee_Price_Prediction/commit/0e25509b8f083255b8e3a82641fb86b09d35df13)
-- `12.14` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #40: [feat: mvp1 demo path and local markdown ingest (T21, T29)](https://github.com/3-Way-Merge/wikify/pull/40)
-- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #39: [docs: align the proposal example and seed notes with the demo scenario](https://github.com/3-Way-Merge/wikify/pull/39)
-- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #38: [fix(wiki): block bulk update and delete on wiki history rows](https://github.com/3-Way-Merge/wikify/pull/38)
-- `12.13` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) PR 병합 #37: [feat(wiki): refuse to start with placeholder secrets when debug is off](https://github.com/3-Way-Merge/wikify/pull/37)
+- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 진행 중 #54: [docs(analysis): 확률의 정확도를 두 기간 모두로 밝히고 그림과 문장을 맞춘다](https://github.com/sjinie/Coffee_Price_Prediction/pull/54)
+- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 진행 중 #53: [fix: 압축, 태블릿의 성적 그래프, 빈 뉴스 문구, DB 테스트의 안전장치를 고친다](https://github.com/sjinie/Coffee_Price_Prediction/pull/53)
+- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 진행 중 #52: [feat(pipeline): 매일의 배치에 SQL 품질 검사를 넣고 화면에 결과를 보인다](https://github.com/sjinie/Coffee_Price_Prediction/pull/52)
+- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #51: [fix(sources): 새해 첫 며칠에 FRED 수집이 멈추지 않게 한다](https://github.com/sjinie/Coffee_Price_Prediction/pull/51)
+- `12.25` [wikify](https://github.com/sjinie/wikify) PR 병합 #1: [chore: point repository links to the personal fork](https://github.com/sjinie/wikify/pull/1)
+- `12.25` [wikify](https://github.com/sjinie/wikify) 릴리스: [Wikify v0.1.9](https://github.com/sjinie/wikify/releases/tag/v0.1.9)
+- `12.25` [wikify](https://github.com/sjinie/wikify) 릴리스: [Wikify v0.1.8](https://github.com/sjinie/wikify/releases/tag/v0.1.8)
+- `12.25` [wikify](https://github.com/sjinie/wikify) 릴리스: [Wikify v0.1.7](https://github.com/sjinie/wikify/releases/tag/v0.1.7)
 <!--END_SECTION:activity-->
