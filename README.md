@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
+- `12.27` [orca-dev](https://github.com/sjinie/orca-dev) PR 병합 #11: [feat!: 멀티 에이전트 절차를 세션 하나와 독립 리뷰로 바꾼다](https://github.com/sjinie/orca-dev/pull/11)
+- `12.27` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #64: [docs: 예측 기간의 이유와 선물 가격의 반영 시차를 적는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/64)
+- `12.27` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #63: [feat(web): 다루는 가격의 범위를 첫 문장에 적고 상세 자료를 접는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/63)
+- `12.27` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #62: [docs: 문서와 화면의 문장을 자연스러운 한국어로 다듬는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/62)
+- `12.26` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #61: [feat(web): 예산을 정하는 세 방법의 비교를 첫 화면 다음에 둔다](https://github.com/sjinie/Coffee_Price_Prediction/pull/61)
+- `12.26` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #60: [fix: 뉴스 조회의 날짜 경계와 구역 직접 링크](https://github.com/sjinie/Coffee_Price_Prediction/pull/60)
 - `12.26` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 2건: [docs(readme): 2025년 팀 캡스톤에서 맡은 역할을 적는다](https://github.com/sjinie/Coffee_Price_Prediction/commit/bbc8ee6ffbacf953b7e051a8001c4cf30fc98a4c)
-- `12.26` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #59: [docs(readme): 2025년 팀 캡스톤에서 맡은 역할을 적는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/59)
 - `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 15건: [docs(readme): 만든 사람을 첫 화면에 적는다](https://github.com/sjinie/Coffee_Price_Prediction/commit/910176a22511fa26d9f6a3a84879ea1e41934c56)
-- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #58: [docs(readme): 만든 사람을 첫 화면에 적는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/58)
-- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #57: [docs(readme): 무엇을 보고 무엇을 정했는지를 README의 중심에 둔다](https://github.com/sjinie/Coffee_Price_Prediction/pull/57)
-- `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #56: [feat(frontend): 판단과 성적을 앞으로 올리고 겹치는 설명을 덜어 낸다](https://github.com/sjinie/Coffee_Price_Prediction/pull/56)
-- `12.25` [wikify](https://github.com/sjinie/wikify) 커밋 2건: [chore: point repository links to the personal fork](https://github.com/sjinie/wikify/commit/97b525e5e4a78dc632a5616af8e039478f3cbdef)
-- `12.24` [3-Way-Merge/wikify](https://github.com/3-Way-Merge/wikify) 커밋 1건: [docs(docs): replace gold vs bronze eval with claude-haiku-5-5 run](https://github.com/3-Way-Merge/wikify/commit/4cc1465d912a65cb5c04fd7239590436af715d7a)
 <!--END_SECTION:activity-->
