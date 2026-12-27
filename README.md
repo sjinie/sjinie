@@ -68,12 +68,12 @@
 **Recent Activity**
 
 <!--START_SECTION:activity-->
+- `12.27` [orca-dev](https://github.com/sjinie/orca-dev) PR 병합 #12: [feat!: 계획, 구현, 검증을 새 세션에 차례로 맡기는 루프로 바꾼다](https://github.com/sjinie/orca-dev/pull/12)
+- `12.27` [orca-dev](https://github.com/sjinie/orca-dev) 커밋 13건: [docs: correct the Orca guide after its review](https://github.com/sjinie/orca-dev/commit/d1ee58f55450819c951e27a17947598ec0667e76)
 - `12.27` [orca-dev](https://github.com/sjinie/orca-dev) PR 병합 #11: [feat!: 멀티 에이전트 절차를 세션 하나와 독립 리뷰로 바꾼다](https://github.com/sjinie/orca-dev/pull/11)
 - `12.27` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #64: [docs: 예측 기간의 이유와 선물 가격의 반영 시차를 적는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/64)
 - `12.27` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #63: [feat(web): 다루는 가격의 범위를 첫 문장에 적고 상세 자료를 접는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/63)
 - `12.27` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #62: [docs: 문서와 화면의 문장을 자연스러운 한국어로 다듬는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/62)
-- `12.26` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #61: [feat(web): 예산을 정하는 세 방법의 비교를 첫 화면 다음에 둔다](https://github.com/sjinie/Coffee_Price_Prediction/pull/61)
-- `12.26` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #60: [fix: 뉴스 조회의 날짜 경계와 구역 직접 링크](https://github.com/sjinie/Coffee_Price_Prediction/pull/60)
 - `12.26` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 2건: [docs(readme): 2025년 팀 캡스톤에서 맡은 역할을 적는다](https://github.com/sjinie/Coffee_Price_Prediction/commit/bbc8ee6ffbacf953b7e051a8001c4cf30fc98a4c)
 - `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 15건: [docs(readme): 만든 사람을 첫 화면에 적는다](https://github.com/sjinie/Coffee_Price_Prediction/commit/910176a22511fa26d9f6a3a84879ea1e41934c56)
 <!--END_SECTION:activity-->
