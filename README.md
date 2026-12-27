@@ -12,7 +12,7 @@
 
 SSAFY final project · Team of 3
 
-A desktop app that uses an LLM to turn scattered notes into a wiki with a source for every sentence, and answers questions based on that wiki.
+An LLM wiki desktop app that turns scattered notes into a wiki with a source for every sentence, and answers questions based on that wiki.
 
 - Built a pipeline that checks the LLM's citations against the original text and rejects documents that fail verification.
 - Moved storage and search from PostgreSQL and Elasticsearch to SQLite, so the app installs and runs without Docker.
