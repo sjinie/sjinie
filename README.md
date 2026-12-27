@@ -53,7 +53,7 @@ A RAG service that explains today's weather using observation data and Korea Met
 |---|---|
 | Languages | Python, SQL |
 | Data | PostgreSQL, SQLite, pandas, Airflow |
-| AI | PyTorch, scikit-learn, LangChain, LangGraph, Chroma |
+| AI | PyTorch, scikit-learn, LangChain, LangGraph, Vector DB |
 | Services | FastAPI, Django, Docker, GitHub Actions |
 | Learning | Spark, Kafka, Hadoop |
 
