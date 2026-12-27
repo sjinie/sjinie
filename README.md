@@ -3,8 +3,7 @@
 - Aspiring AI/Data Engineer
 - Building data pipelines, forecasting models and RAG services with Python and SQL
 - Education: B.E. in Data Science, Myongji University (2026)
-- Certifications: SQLD, ADsP
-- Language: OPIc AL
+- Certifications: SQLD, ADsP, OPIc AL
 - [LinkedIn](https://www.linkedin.com/in/seokjin-hong-81884622a/)
 
 ## Projects
