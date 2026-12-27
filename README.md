@@ -70,10 +70,10 @@ A RAG service that explains today's weather using observation data and Korea Met
 - `12.27` [orca-dev](https://github.com/sjinie/orca-dev) PR 병합 #12: [feat!: run plan, build and review as separate fresh sessions](https://github.com/sjinie/orca-dev/pull/12)
 - `12.27` [orca-dev](https://github.com/sjinie/orca-dev) 커밋 13건: [docs: correct the Orca guide after its review](https://github.com/sjinie/orca-dev/commit/d1ee58f55450819c951e27a17947598ec0667e76)
 - `12.27` [orca-dev](https://github.com/sjinie/orca-dev) PR 병합 #11: [feat!: replace multi-agent flow with one independently reviewed session](https://github.com/sjinie/orca-dev/pull/11)
+- `12.27` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 3건: [docs: 예측 기간의 이유를 원래 기록에 맞추고 반영 시차를 한계에 적는다](https://github.com/sjinie/Coffee_Price_Prediction/commit/7c4c2bf7b49aa038c1557eb644af0b930961efb3)
 - `12.27` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #64: [docs: 예측 기간의 이유와 선물 가격의 반영 시차를 적는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/64)
 - `12.27` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #63: [feat(web): 다루는 가격의 범위를 첫 문장에 적고 상세 자료를 접는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/63)
-- `12.27` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #62: [docs: 문서와 화면의 문장을 자연스러운 한국어로 다듬는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/62)
-- `12.26` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 6건: [fix(analysis): 최근 1년 방법이 왜 자주 모자랐는지를 바로잡는다](https://github.com/sjinie/Coffee_Price_Prediction/commit/a51858b22df3f8835a8fd08d574b2192a75ef9d7)
+- `12.26` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 9건: [fix(web): 주소의 구역으로 바로 이동한다](https://github.com/sjinie/Coffee_Price_Prediction/commit/77cd7607aba6881df8136a41bc188b9f85048117)
 - `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 15건: [docs(readme): 만든 사람을 첫 화면에 적는다](https://github.com/sjinie/Coffee_Price_Prediction/commit/910176a22511fa26d9f6a3a84879ea1e41934c56)
 <!--END_SECTION:activity-->
 
