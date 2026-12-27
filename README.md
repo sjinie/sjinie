@@ -8,6 +8,17 @@
 
 ## Projects
 
+### [Wikify](https://github.com/3-Way-Merge/wikify)
+
+SSAFY final project · Team of 3
+
+A desktop app that uses an LLM to turn scattered notes into a wiki with a source for every sentence, and answers questions based on that wiki.
+
+- Built a pipeline that checks the LLM's citations against the original text and rejects documents that fail verification.
+- Moved storage and search from PostgreSQL and Elasticsearch to SQLite, so the app installs and runs without Docker.
+
+`Python` `Django` `LangChain` `SQLite` `Vue`
+
 ### [Coffee Price Prediction](https://github.com/sjinie/Coffee_Price_Prediction)
 
 Solo project · Started Sep 2026, in operation · [Live service](https://coffee-price-sjinie.koreacentral.cloudapp.azure.com/)
@@ -19,17 +30,6 @@ Calculates every day how high coffee futures prices could rise over the next six
 - Deploys only code that passes the tests, and rolls back to the previous version if the new one does not respond.
 
 `Python` `PostgreSQL` `CatBoost` `FastAPI` `Vue` `Docker` `GitHub Actions`
-
-### [Wikify](https://github.com/3-Way-Merge/wikify)
-
-SSAFY final project · Team of 3
-
-A desktop app that uses an LLM to turn scattered notes into a wiki with a source for every sentence, and answers questions based on that wiki.
-
-- Built a pipeline that checks the LLM's citations against the original text and rejects documents that fail verification.
-- Moved storage and search from PostgreSQL and Elasticsearch to SQLite, so the app installs and runs without Docker.
-
-`Python` `Django` `LangChain` `SQLite` `Vue`
 
 ### [Weather RAG](https://github.com/sjinie/weather-rag)
 
