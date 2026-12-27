@@ -1,81 +1,70 @@
-# 홍석진
+## Jinie
 
-**데이터 엔지니어 · AI 엔지니어 지망**
+- Aspiring AI/Data Engineer
+- Building data pipelines, forecasting models and RAG services with Python and SQL
+- Education: B.E. in Data Science, Myongji University (2026)
+- Certifications: SQLD, ADsP
+- Language: OPIc AL
+- [LinkedIn](https://www.linkedin.com/in/seokjin-hong-81884622a/)
 
-데이터를 모으고 검증해 예측 모델과 RAG 서비스로 만듭니다. 주로 Python과 SQL을 쓰고, 배포와 운영까지 직접 합니다.
+## Projects
 
-[LinkedIn](https://www.linkedin.com/in/seokjin-hong-81884622a/)
+### [Coffee Price Prediction](https://github.com/sjinie/Coffee_Price_Prediction)
 
-## 프로젝트
+Solo project · Started Sep 2026, in operation · [Live service](https://coffee-price-sjinie.koreacentral.cloudapp.azure.com/)
 
-### [원두 예산, 얼마로 잡을까](https://github.com/sjinie/Coffee_Price_Prediction)
+Calculates every day how high coffee futures prices could rise over the next six months, to help cafes set a budget for beans.
 
-1인 프로젝트 · 2026.09 시작, 운영 중 · [서비스 보기](https://coffee-price-sjinie.koreacentral.cloudapp.azure.com/)
-
-커피 선물 가격이 여섯 달 뒤까지 얼마나 오를 수 있는지 매일 계산해, 카페가 원두 예산을 정하도록 돕는 서비스입니다.
-
-- 가격, 환율, 날씨 등 데이터 12개를 매일 수집하고 검증해 예측합니다. 결과는 PostgreSQL에 저장하고 실제 가격이 나오면 채점합니다.
-- 2026년 10월 5일부터 12월 24일까지 예약 실행 79번이 모두 완료됐습니다.
-- 테스트를 통과한 코드만 배포하고, 새 버전이 응답하지 않으면 이전 버전으로 되돌립니다.
+- Collects and validates 12 datasets daily, including prices, exchange rates and weather, then runs the forecast. Results are stored in PostgreSQL and scored once actual prices come out.
+- All 79 scheduled runs between Oct 5 and Dec 24, 2026 completed.
+- Deploys only code that passes the tests, and rolls back to the previous version if the new one does not respond.
 
 `Python` `PostgreSQL` `CatBoost` `FastAPI` `Vue` `Docker` `GitHub Actions`
 
-<a href="https://coffee-price-sjinie.koreacentral.cloudapp.azure.com/"><img src="https://raw.githubusercontent.com/sjinie/Coffee_Price_Prediction/main/docs/images/dashboard.png" width="640" alt="커피 선물 가격의 지난 예측 범위와 오늘 계산한 예산 상한을 보여 주는 서비스 화면"></a>
-
 ### [Wikify](https://github.com/3-Way-Merge/wikify)
 
-SSAFY 최종 프로젝트 · 3인 팀
+SSAFY final project · Team of 3
 
-흩어진 노트를 LLM으로 정리해 문장마다 출처가 달린 위키로 만들고, 그 위키를 근거로 질문에 답하는 데스크톱 앱입니다.
+A desktop app that uses an LLM to turn scattered notes into a wiki with a source for every sentence, and answers questions based on that wiki.
 
-- LLM이 단 인용을 원문과 대조하고, 검증에 실패한 문서는 반영하지 않는 파이프라인을 만들었습니다.
-- PostgreSQL과 Elasticsearch로 돌던 저장과 검색을 SQLite로 옮겨, Docker 없이 설치해 쓸 수 있게 했습니다.
+- Built a pipeline that checks the LLM's citations against the original text and rejects documents that fail verification.
+- Moved storage and search from PostgreSQL and Elasticsearch to SQLite, so the app installs and runs without Docker.
 
 `Python` `Django` `LangChain` `SQLite` `Vue`
 
 ### [Weather RAG](https://github.com/sjinie/weather-rag)
 
-SSAFY AI 프로젝트
+SSAFY AI project
 
-관측 데이터와 기상청 문서를 근거로 오늘 날씨를 설명하는 RAG 서비스입니다.
+A RAG service that explains today's weather using observation data and Korea Meteorological Administration documents.
 
-- 수치는 SQLite에서, 문서는 벡터 검색으로 찾고 답변이 실제로 인용한 근거만 보여 줍니다.
-- 틀린 문항을 분석해 검색어 생성 프롬프트를 고쳤고, 핵심 사실 정답이 25문항 중 20개에서 24개로 늘었습니다.
+- Looks up numbers in SQLite and documents with vector search, and shows only the sources the answer actually cites.
+- Analyzed wrong answers and fixed the query generation prompt, raising answers with the correct key facts from 20 to 24 out of 25 questions.
 
 `Python` `LangGraph` `Chroma` `SQLite` `Streamlit`
 
-### 그 밖의 작업
+### Other Work
 
-- [orca-dev](https://github.com/sjinie/orca-dev): 개발 요청을 계획, 구현, 검증으로 나눠 서로 다른 AI 세션에 맡기는 스킬
-- [2026 빅콘테스트](https://github.com/sjinie/2026BigContest): AI데이터분석 부문 참가, 4인 팀. 날씨에 따라 매출이 줄어드는 지역과 업종 분석
+- [orca-dev](https://github.com/sjinie/orca-dev): An agent skill that splits a development request into planning, implementation and verification, each handled by a separate AI session
+- [2026 BigContest](https://github.com/sjinie/2026BigContest): Participated in the AI data analysis track as a team of 4, analyzing which areas and business types lose sales depending on the weather
 
-## 기술
+## Tech Stack
 
-| 분야 | 사용 기술 |
+| Area | Technologies |
 |---|---|
-| 언어 | Python, SQL |
-| 데이터 | PostgreSQL, SQLite, pandas, Airflow |
+| Languages | Python, SQL |
+| Data | PostgreSQL, SQLite, pandas, Airflow |
 | AI | LangChain, LangGraph, Chroma, CatBoost, scikit-learn |
-| 서비스 | FastAPI, Django, Docker, GitHub Actions |
-| 학습 | Spark, Kafka, Hadoop |
-
-## 이력
-
-| 기간 | 내용 |
-|---|---|
-| 2026.07 ~ 2026.12 | SSAFY 16기 데이터 트랙 1학기 수료 |
-| 2026 | 명지대학교 데이터사이언스 학사 졸업 |
-| 2023.08 ~ 2024.02 | 쓰리에스코어 서버 관리 인턴 |
-
-자격: SQLD, ADsP, OPIc AL
+| Services | FastAPI, Django, Docker, GitHub Actions |
+| Learning | Spark, Kafka, Hadoop |
 
 <details>
-<summary>최근 활동</summary>
+<summary>Recent Activity</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sjinie/sjinie/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sjinie/sjinie/output/github-snake.svg" />
-  <img alt="GitHub 기여 그래프" src="https://raw.githubusercontent.com/sjinie/sjinie/output/github-snake.svg" />
+  <img alt="GitHub contribution graph" src="https://raw.githubusercontent.com/sjinie/sjinie/output/github-snake.svg" />
 </picture>
 
 <!--START_SECTION:activity-->
