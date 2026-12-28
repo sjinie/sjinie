@@ -71,8 +71,8 @@ A RAG service that explains today's weather using observation data and Korea Met
 - `12.27` [orca-dev](https://github.com/sjinie/orca-dev) 커밋 13건: [docs: correct the Orca guide after its review](https://github.com/sjinie/orca-dev/commit/d1ee58f55450819c951e27a17947598ec0667e76)
 - `12.27` [orca-dev](https://github.com/sjinie/orca-dev) PR 병합 #11: [feat!: replace multi-agent flow with one independently reviewed session](https://github.com/sjinie/orca-dev/pull/11)
 - `12.27` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #64: [docs: 예측 기간의 이유와 선물 가격의 반영 시차를 적는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/64)
-- `12.27` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #63: [feat(web): 다루는 가격의 범위를 첫 문장에 적고 상세 자료를 접는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/63)
 - `12.27` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 8건: [docs: 가리키는 대상이 흐려진 문장을 바로잡는다](https://github.com/sjinie/Coffee_Price_Prediction/commit/7def0dc63e7cbf11aee57c0044837e2e6c426293)
+- `12.27` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) PR 병합 #63: [feat(web): 다루는 가격의 범위를 첫 문장에 적고 상세 자료를 접는다](https://github.com/sjinie/Coffee_Price_Prediction/pull/63)
 - `12.26` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 9건: [fix(web): 주소의 구역으로 바로 이동한다](https://github.com/sjinie/Coffee_Price_Prediction/commit/77cd7607aba6881df8136a41bc188b9f85048117)
 - `12.25` [Coffee_Price_Prediction](https://github.com/sjinie/Coffee_Price_Prediction) 커밋 15건: [docs(readme): 만든 사람을 첫 화면에 적는다](https://github.com/sjinie/Coffee_Price_Prediction/commit/910176a22511fa26d9f6a3a84879ea1e41934c56)
 <!--END_SECTION:activity-->
